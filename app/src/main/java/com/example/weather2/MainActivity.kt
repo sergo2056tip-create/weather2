@@ -62,7 +62,7 @@ class MainActivity : AppCompatActivity() {
                     )
                 }
             } catch (e: Exception) {
-                showError("Нет соединения с интернетом")
+
             }
         }
     }
